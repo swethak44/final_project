@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Cotton T-Shirt",
+    "oldPrice": "$35",
+    "newPrice": "$25",
+    "rating": 4.3,
+    "badge": "SALE",
+    "image": "img1"
+  },
+  {
+    "id": 2,
+    "name": "Slim Fit Formal Trousers",
+    "oldPrice": "$55",
+    "newPrice": "$40",
+    "rating": 4.6,
+    "badge": "NEW",
+    "image": "img2"
+  },
+  {
+    "id": 3,
+    "name": "Fancy Short Top",
+    "oldPrice": "$85",
+    "newPrice": "$65",
+    "rating": 4.1,
+    "badge": "",
+    "image": "img3"
+  },
+  {
+    "id": 4,
+    "name": "Elegant Party Gown",
+    "oldPrice": "$180",
+    "newPrice": "$120",
+    "rating": 4.8,
+    "badge": "HOT",
+    "image": "img4"
+  }
+ 
+]
+

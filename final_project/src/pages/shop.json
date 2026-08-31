@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Cotton T-Shirt",
+    "oldPrice": "$35",
+    "newPrice": "$25",
+    "rating": 4.3,
+    "badge": "SALE",
+    "image": "img5"
+  },
+  {
+    "id": 2,
+    "name": "Slim Fit Formal Trousers",
+    "oldPrice": "$55",
+    "newPrice": "$40",
+    "rating": 4.6,
+    "badge": "NEW",
+    "image": "imgb1"
+  },
+  {
+    "id": 3,
+    "name": "Sports Running Tracksuit",
+    "oldPrice": "$85",
+    "newPrice": "$65",
+    "rating": 4.1,
+    "badge": "",
+    "image": "img6"
+  },
+  {
+    "id": 4,
+    "name": "Elegant Party Gown",
+    "oldPrice": "$180",
+    "newPrice": "$120",
+    "rating": 4.8,
+    "badge": "HOT",
+    "image": "imgb2"
+  },
+  {
+    "id": 5,
+    "name": "Denim Blue Jeans",
+    "oldPrice": "$70",
+    "newPrice": "$50",
+    "rating": 4.0,
+    "badge": "",
+    "image": "img7"
+  },
+  {
+    "id": 6,
+    "name": "Designer Salwar Suit",
+    "oldPrice": "$120",
+    "newPrice": "$90",
+    "rating": 4.5,
+    "badge": "HOT",
+    "image": "imgb3"
+  },
+  {
+    "id": 7,
+    "name": "Printed Casual Kurta",
+    "oldPrice": "$50",
+    "newPrice": "$35",
+    "rating": 4.2,
+    "badge": "SALE",
+    "image": "img8"
+  },
+  {
+    "id": 8,
+    "name": "Premium Leather Jacket",
+    "oldPrice": "$220",
+    "newPrice": "$160",
+    "rating": 4.9,
+    "badge": "SALE",
+    "image": "imgb4"
+  }
+]

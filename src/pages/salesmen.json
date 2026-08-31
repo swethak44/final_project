@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Cotton T-Shirt",
+    "promo": "Buy a Shirt + Jeans Combo at 30% OFF",
+    "oldPrice": "$35",
+    "newPrice": "$25",
+    "rating": 4.3,
+    "badge": "SALE",
+    "image": "imgl"
+  },
+  {
+    "id": 2,
+    "name": "Slim Fit Formal Trousers",
+    "promo": "Get 20% OFF on Swetshirt this week",
+    "oldPrice": "$55",
+    "newPrice": "$40",
+    "rating": 4.6,
+    "badge": "NEW",
+    "image": "imgm"
+  },
+  {
+    "id": 3,
+    "name": "Fancy Short Top",
+    "promo": "Buy a Shirt + Jeans Combo at 30% OFF",
+    "oldPrice": "$85",
+    "newPrice": "$65",
+    "rating": 4.1,
+    "badge": "",
+    "image": "imgn"
+  },
+  {
+    "id": 4,
+    "name": "Elegant Party Gown",
+    "promo": "Special Offer: 30% OFF this weekend!",
+    "oldPrice": "$180",
+    "newPrice": "$120",
+    "rating": 4.8,
+    "badge": "HOT",
+    "image": "imgp"
+  }
+]

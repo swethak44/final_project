@@ -1,0 +1,41 @@
+.salebg{
+    min-height: 550px;
+    display:flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    margin-top: 20px;
+}
+.salebg::before{
+    content: '';
+    background-image: url('../components/img/salebg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left:0;
+    bottom:0;
+    right:0;
+    /* opacity: 0.45; */
+    
+}
+
+h1{
+   
+    margin-left: 70px;
+    font-size: 80px;
+    z-index: 1;
+    position: relative;
+}
+
+.btn-buy {
+  padding: 10px 15px;
+  background-color:rgb(15, 76, 190);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  margin-left: 80px;
+}

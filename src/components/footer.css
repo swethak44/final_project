@@ -1,0 +1,39 @@
+footer{
+    background-color:lightgrey;
+    min-height: 40px;
+    margin-top: 50px;
+}
+footer li{
+    padding: 3px;
+    text-align: left;
+}
+
+.footsec{
+    background-color:darkgray;
+    min-height: 250px;
+}
+.footsec i{
+    margin-left: 10px;
+}
+.email input{
+    /* background: #fff; */
+    border-radius: 6px;
+    outline: none;
+    border-radius: 6px;
+    
+
+}
+.email button{
+    /* padding: 10px 20px; */
+    margin-left: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.footsec{
+    background-color: white;
+    min-height: 100px;
+}
