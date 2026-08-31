@@ -66,7 +66,7 @@ export default function Footer() {
               <Container>
                   <Row>
                         <Col lg={6}>
-                          <h6 className='lead fs-6 text-black mt-5'>Copyright © 2025 Shopify | Powered By Shopify |</h6>
+                          <h6 className='lead fs-6 text-black mt-5'>Copyright © 2025 StyleNest | Powered By StyleNest |</h6>
                     
                         </Col>
                         <Col lg={6}>
